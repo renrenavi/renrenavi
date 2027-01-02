@@ -1,6 +1,6 @@
 # Abhinandan Rajbhandari
 
-I work on data science, optimisation and geospatial data, mostly on questions from Nepal. I'm looking for data science roles, PhD positions, and workshops or conferences.
+I work on data science, optimisation, geospatial data and language tools, mostly on questions from Nepal. I'm looking for data science roles, PhD positions, and workshops or conferences.
 
 [renren.avi@gmail.com](mailto:renren.avi@gmail.com) · [LinkedIn](https://www.linkedin.com/in/abhinandan-rajbhandari-079600459/)
 
@@ -17,6 +17,24 @@ Forecasts PM2.5 at one monitor 1 to 24 hours ahead, with calibrated ranges. Erro
 
 **[fairsite](https://github.com/renrenavi/fairsite)** (Python package)
 Chooses where to put facilities by solving coverage and fairness exactly, and reports how far each answer could be from the best one.
+
+## Language and AI
+
+**[nepali-search](https://github.com/renrenavi/nepali-search)** (Python)
+Search Nepali text in English, Nepali script or Nepali typed in Latin letters. For Latin letters, the right passage comes first 68% of the time, against 18% for the language model alone.
+
+- **[nepali-bill-reader](https://github.com/renrenavi/nepali-bill-reader)**: Uses the sums printed on a bill to catch misread digits: 90% of fields right becomes 96% on ten practice bills.
+- **[nepal-data-mcp](https://github.com/renrenavi/nepal-data-mcp)**: Lets an assistant answer from measured data on air, lakes, hospitals, city growth and the stock index.
+- **[answer-checker](https://github.com/renrenavi/answer-checker)**: Flags sentences that the source does not support. Runs on a laptop; F1 of 63% on 900 RAGTruth answers.
+- **[private-doc-search](https://github.com/renrenavi/private-doc-search)**: Searches your own PDFs by meaning inside the browser, so the files never leave your computer.
+- **[tiny-language-model](https://github.com/renrenavi/tiny-language-model)**: Written from scratch in PyTorch and trained in 23 minutes on a four-core computer, with five experiments.
+
+## More data and statistics
+
+- **[kathmandu-growth](https://github.com/renrenavi/kathmandu-growth)**: Satellite maps of the Valley for 2018 to 2026. Built-up land rose about 14%, plausibly 6 to 29%.
+- **[nepse-forecast-test](https://github.com/renrenavi/nepse-forecast-test)**: Models that look brilliant on past NEPSE prices lose nearly everything with a one-day delay and normal fees.
+- **[honest-ranges](https://github.com/renrenavi/honest-ranges)**: Keeps a forecast’s range reliable as conditions change: 84 to 85% in the worst month against 80 to 82%, aiming for 90%.
+- **[ab-test-simulator](https://github.com/renrenavi/ab-test-simulator)**: An interactive page. Stopping early names a false winner in 22% of tests, not 5%.
 
 ## Websites
 
